@@ -63,17 +63,17 @@ export const resumeCopy: Record<
   en: {
     title: 'Resume',
     summary:
-      'Backend developer focused on Discord platforms at community scale. Core developer of Juniper 2019–2025 (1.29M servers and 4.9M users served to date); cut p95 query time from 1.4 s to 18 ms and peak database CPU from 85% to 15%. Founder of Cheterin, an open-source multi-server Discord bot with a web dashboard, and partner developer on Discord Quests for VALORANT. Looking for part-time backend / platform roles in Hungary, the EU, or remote (up to 30 hours per week) alongside full-time CS studies at ELTE.',
+      'Backend and systems developer focused on Discord platforms and native tooling at scale. Author of PhoeCord (native Discord mod loader in Rust + WASM); creator and dev lead of Val Qauym; core developer of Juniper 2019–2025 (1.29M servers and 4.9M users served; cut p95 query time from 1.4 s to 18 ms and peak database CPU from 85% to 15%). Founder of Cheterin and partner developer on Discord Quests for VALORANT. Looking for part-time backend / platform roles in Hungary, the EU, or remote (up to 30 hours per week) alongside full-time CS studies at ELTE.',
     education: {
       school: 'Eötvös Loránd University (ELTE)',
       detail: 'BSc, Computer Science · Faculty of Informatics · Budapest, Hungary',
       dates: '2026 — 2029 (expected)',
     },
     skillGroups: [
-      { name: 'Primary', items: 'Python, TypeScript / Node.js, Go, Java, SQL (PostgreSQL)' },
-      { name: 'Familiar', items: 'Dart (Flutter), C#, C++' },
-      { name: 'Platforms', items: 'Discord API, Linux, nginx, systemd, GitHub Actions, React' },
-      { name: 'Focus', items: 'Database performance, bot architecture, community infrastructure' },
+      { name: 'Primary', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
+      { name: 'Familiar', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
+      { name: 'Platforms', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
+      { name: 'Focus', items: 'Database performance, bot architecture, native proxies, community infrastructure' },
     ],
     languages: [
       { name: 'Azerbaijani', level: 'Native' },
@@ -86,17 +86,17 @@ export const resumeCopy: Record<
   ru: {
     title: 'Резюме',
     summary:
-      'Backend-разработчик, Discord-платформы для больших сообществ. Core-разработчик Juniper 2019–2025 (за всё время 1,29 млн серверов и 4,9 млн пользователей); сократил p95 времени запроса с 1,4 с до 18 мс и пиковую нагрузку на CPU базы с 85% до 15%. Основатель Cheterin, open-source мульти-серверного Discord-бота с веб-дашбордом, и партнёр-разработчик Discord Quests для VALORANT. Ищу part-time backend / platform роли в Венгрии, EU или remote (до 30 часов в неделю), параллельно с очным обучением на CS в ELTE.',
+      'Backend- и системный разработчик, Discord-платформы и нативный тулинг для больших сообществ. Автор PhoeCord (нативный мод-лоадер для Discord на Rust + WASM); создатель и руководитель разработки Val Qauym; core-разработчик Juniper 2019–2025 (1,29 млн серверов и 4,9 млн пользователей; сократил p95 с 1,4 с до 18 мс и пик CPU БД с 85% до 15%). Основатель Cheterin и партнёр-разработчик Discord Quests для VALORANT. Ищу part-time backend / platform роли в Венгрии, EU или remote (до 30 часов в неделю), параллельно с очным обучением на CS в ELTE.',
     education: {
       school: 'Университет Этвеша Лоранда (ELTE)',
       detail: 'Бакалавриат, Computer Science · Faculty of Informatics · Будапешт, Венгрия',
       dates: '2026 — 2029 (ожидается)',
     },
     skillGroups: [
-      { name: 'Основные', items: 'Python, TypeScript / Node.js, Go, Java, SQL (PostgreSQL)' },
-      { name: 'Знаком', items: 'Dart (Flutter), C#, C++' },
-      { name: 'Платформы', items: 'Discord API, Linux, nginx, systemd, GitHub Actions, React' },
-      { name: 'Фокус', items: 'Производительность БД, архитектура ботов, инфраструктура сообществ' },
+      { name: 'Основные', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
+      { name: 'Знаком', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
+      { name: 'Платформы', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
+      { name: 'Фокус', items: 'Производительность БД, архитектура ботов, нативные прокси, инфраструктура сообществ' },
     ],
     languages: [
       { name: 'Азербайджанский', level: 'родной' },
@@ -109,17 +109,17 @@ export const resumeCopy: Record<
   hu: {
     title: 'Önéletrajz',
     summary:
-      'Backend fejlesztő, aki Discord-platformokra specializálódott közösségi léptékben. A Juniper core fejlesztője 2019–2025 között (eddig 1,29 millió szervert és 4,9 millió felhasználót szolgált ki); a p95 lekérdezési időt 1,4 s-ról 18 ms-ra, az adatbázis csúcs CPU-terhelését 85%-ról 15%-ra csökkentettem. A Cheterin alapítója, egy nyílt forráskódú, több szerveres Discord-bot webes vezérlőpulttal, valamint partnerfejlesztő a VALORANT Discord Quests projektjében. Részmunkaidős backend / platform szerepeket keresek Magyarországon, az EU-ban vagy távmunkában (heti 30 óráig), a nappali tagozatos ELTE-s informatikai tanulmányaim mellett.',
+      'Backend és rendszerfejlesztő, Discord-platformokra és natív eszközökre specializálódva. A PhoeCord szerzője (natív Discord mod loader Rust + WASM alapon); a Val Qauym alkotója; a Juniper core fejlesztője 2019–2025 között (1,29 millió szerver és 4,9 millió felhasználó; p95 lekérdezési idő 1,4 s-ról 18 ms-ra, CPU-terhelés 85%-ról 15%-ra csökkentve). A Cheterin alapítója és partnerfejlesztő a VALORANT Discord Quests projektjében. Részmunkaidős backend / platform szerepeket keresek Magyarországon, az EU-ban vagy távmunkában (heti 30 óráig), az ELTE-s informatikai tanulmányaim mellett.',
     education: {
       school: 'Eötvös Loránd Tudományegyetem (ELTE)',
       detail: 'BSc, Informatika · Informatikai Kar · Budapest, Magyarország',
       dates: '2026 — 2029 (várható)',
     },
     skillGroups: [
-      { name: 'Elsődleges', items: 'Python, TypeScript / Node.js, Go, Java, SQL (PostgreSQL)' },
-      { name: 'Ismerős', items: 'Dart (Flutter), C#, C++' },
-      { name: 'Platformok', items: 'Discord API, Linux, nginx, systemd, GitHub Actions, React' },
-      { name: 'Fókusz', items: 'Adatbázis-teljesítmény, botarchitektúra, közösségi infrastruktúra' },
+      { name: 'Elsődleges', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
+      { name: 'Ismerős', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
+      { name: 'Platformok', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
+      { name: 'Fókusz', items: 'Adatbázis-teljesítmény, botarchitektúra, natív proxyk, közösségi infrastruktúra' },
     ],
     languages: [
       { name: 'Azerbajdzsáni', level: 'Anyanyelvi' },
@@ -206,6 +206,31 @@ export const marqueeStack = [
 ];
 
 export const projects: Project[] = [
+  {
+    id: 'phoecord',
+    name: 'PhoeCord',
+    href: 'https://phoecord.dev/',
+    github: 'https://github.com/Nanda070/phoecord',
+    featured: true,
+    group: 'lead',
+    dates: { en: '2026 — Present', ru: '2026 — н. в.' },
+    stack: 'Rust, WASM, GPUI, rustls, rcgen',
+    role: { en: 'Author & lead developer', ru: 'Автор и ведущий разработчик' },
+    summary: {
+      en: 'Next-generation native mod loader for Discord (Project Phoenix in Rust + GPUI, plus today’s client) with a local MITM proxy and sandboxed WASM plugins.',
+      ru: 'Нативный мод-лоадер нового поколения для Discord (Project Phoenix на Rust + GPUI и текущий клиент) с локальным MITM-прокси и WASM-плагинами в песочнице.',
+    },
+    bullets: {
+      en: [
+        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles 60+ plugins across client updates, paired with an in-process GPUI loader for themes and UI.',
+        'Sandboxed WASM plugin runtime supporting third-party plugins in Rust or TypeScript without rebuilding, plus self-updating signed releases for Windows, macOS and Linux.',
+      ],
+      ru: [
+        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет 60+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы и UI.',
+        'Изолированный WASM-рантайм для сторонних плагинов на Rust или TypeScript без пересборки, плюс автообновление с проверкой подписи для Windows, macOS и Linux.',
+      ],
+    },
+  },
   {
     id: 'valqauym',
     name: 'Val Qauym',
@@ -314,21 +339,21 @@ export const projects: Project[] = [
   },
   {
     id: 'chetmedia',
-    name: 'ChetMedia',
-    href: 'https://chetmedia.com/',
-    github: 'https://github.com/Nanda070/chetmedia.com',
-    featured: true,
+    name: 'Cheterin Media',
+    href: 'https://github.com/Nanda070/cheterin-media',
+    github: 'https://github.com/Nanda070/cheterin-media',
+    featured: false,
     group: 'other',
     offResume: true,
     dates: { en: '2026 — Present', ru: '2026 — н. в.' },
     role: { en: 'Founder', ru: 'Founder' },
     summary: {
-      en: 'Anime streaming in the Cheterin stack — catalog, watch, keep it moving.',
-      ru: 'Аниме-стриминг экосистемы Cheterin — каталог, просмотр, живой сервис.',
+      en: 'Media module and tooling in the Cheterin ecosystem.',
+      ru: 'Медиа-модуль и инструменты в экосистеме Cheterin.',
     },
     bullets: {
-      en: ['Built and operate the streaming product for the Cheterin audience.'],
-      ru: ['Собрал и веду стриминговый продукт для аудитории Cheterin.'],
+      en: ['Media repository in the Cheterin stack.'],
+      ru: ['Медиа-репозиторий в стеке Cheterin.'],
     },
   },
   {
@@ -699,6 +724,120 @@ export const projects: Project[] = [
     bullets: {
       en: ['Server-side casino games for survival servers.'],
       ru: ['Серверные казино-игры для survival-серверов.'],
+    },
+  },
+  {
+    id: 'rmcord',
+    name: 'rmcord',
+    href: 'https://github.com/Nanda070/rmcord',
+    stack: 'TypeScript',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Bulk delete your Discord messages from a floating panel.',
+      ru: 'Массовое удаление своих сообщений в Discord из плавающей панели.',
+    },
+    bullets: {
+      en: ['Client-side tool for cleaning up Discord message history with a floating UI.'],
+      ru: ['Клиентский инструмент для очистки истории сообщений Discord через плавающую панель.'],
+    },
+  },
+  {
+    id: 'livewall',
+    name: 'LiveWall',
+    href: 'https://github.com/Nanda070/LiveWall',
+    stack: 'Swift, GLSL, macOS',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Fork / contributor', ru: 'Форк / контрибьютор' },
+    summary: {
+      en: 'Live wallpapers for macOS: video, web, GLSL shaders and interactive scenes in Swift.',
+      ru: 'Живые обои для macOS: видео, веб, GLSL-шейдеры и интерактивные сцены на Swift.',
+    },
+    bullets: {
+      en: ['Native macOS Wallpaper Engine alternative built with Swift and GLSL shaders.'],
+      ru: ['Нативный аналог Wallpaper Engine для macOS на Swift с поддержкой GLSL-шейдеров.'],
+    },
+  },
+  {
+    id: 'v-shift',
+    name: 'V-Shift',
+    href: 'https://github.com/Nanda070/V-Shift',
+    stack: 'Go, Windows',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Riot Games account switcher for Windows.',
+      ru: 'Быстрый переключатель аккаунтов Riot Games для Windows.',
+    },
+    bullets: {
+      en: ['Lightweight Go utility to switch Riot Games accounts without re-entering credentials.'],
+      ru: ['Лёгкая утилита на Go для переключения аккаунтов Riot Games без повторного ввода пароля.'],
+    },
+  },
+  {
+    id: 'valorant-utils',
+    name: 'VALORANT-Utils',
+    href: 'https://github.com/Nanda070/VALORANT-Utils',
+    stack: 'Python',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'VALORANT utilities packaged in a clean desktop GUI.',
+      ru: 'Набор утилит для VALORANT с аккуратным десктопным GUI.',
+    },
+    bullets: {
+      en: ['Desktop helper utilities for VALORANT written in Python.'],
+      ru: ['Десктопные утилиты для VALORANT на Python.'],
+    },
+  },
+  {
+    id: 'valq-legends',
+    name: 'ValqLegends',
+    href: 'https://github.com/Nanda070/ValqLegends',
+    stack: 'Java, Python, Paper 1.21.11',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Thirteen legendary weapons with active abilities for Paper 1.21.11.',
+      ru: 'Тринадцать легендарных оружий с активными способностями для Paper 1.21.11.',
+    },
+    bullets: {
+      en: ['Custom active abilities and item mechanics for Paper 1.21.11 servers.'],
+      ru: ['Кастомные активные способности и механики предметов для серверов Paper 1.21.11.'],
+    },
+  },
+  {
+    id: 'valq-upgrader',
+    name: 'ValqUpgrader',
+    href: 'https://github.com/Nanda070/ValqUpgrader',
+    stack: 'Java, Paper 1.21.5',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Item upgrade wheel with a custom resource pack for Paper 1.21.5 (VALQAUYM).',
+      ru: 'Колесо апгрейда предметов с ресурспаком для Paper 1.21.5 (VALQAUYM).',
+    },
+    bullets: {
+      en: ['Interactive upgrade wheel UI driven by a custom Minecraft resource pack.'],
+      ru: ['Интерактивное колесо улучшения предметов на базе кастомного ресурспака.'],
     },
   },
 ];

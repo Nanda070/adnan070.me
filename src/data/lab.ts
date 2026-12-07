@@ -314,6 +314,56 @@ export const labExtra: Record<string, LabExtra> = {
       },
     ],
   },
+  phoecord: {
+    cat: 'bots',
+    tag: { en: 'Discord mod loader · Rust', ru: 'Мод-лоадер Discord · Rust', hu: 'Discord mod loader · Rust' },
+    big: '60+',
+    status: live,
+    kpis: [
+      ['60+', { en: 'built-in & ported plugins', ru: 'встроенных и портированных плагинов', hu: 'beépített és portolt plugin' }],
+      ['WASM', { en: 'sandboxed plugin runtime', ru: 'изолированный рантайм плагинов', hu: 'sandboxolt plugin-futókörnyezet' }],
+      ['2 layers', { en: 'MITM proxy + GPUI loader', ru: 'MITM-прокси + GPUI-лоадер', hu: 'MITM proxy + GPUI loader' }],
+      ['v0.9.1', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
+    ],
+    flow: [
+      [
+        { en: 'Network proxy layer', ru: 'Сетевой прокси-слой', hu: 'Hálózati proxy-réteg' },
+        {
+          en: 'Local TLS proxy (rustls + rcgen) intercepts Discord REST and Gateway traffic; most plugins live here and survive client updates.',
+          ru: 'Локальный TLS-прокси (rustls + rcgen) перехватывает REST и Gateway-трафик Discord; большая часть плагинов живёт здесь и переживает обновления.',
+          hu: 'A helyi TLS proxy (rustls + rcgen) kezeli a Discord REST és Gateway forgalmát; a legtöbb plugin itt fut, és túléli a kliensfrissítéseket.',
+        },
+      ],
+      [
+        { en: 'Sandboxed WASM plugins', ru: 'WASM-плагины в песочнице', hu: 'Sandboxolt WASM pluginok' },
+        {
+          en: 'Third-party plugins written in Rust or TypeScript load dynamically as WASM modules without recompiling PhoeCord.',
+          ru: 'Сторонние плагины на Rust или TypeScript подгружаются как WASM-модули без пересборки PhoeCord.',
+          hu: 'A Rust vagy TypeScript alapú külső pluginok dinamikusan, WASM-modulként töltődnek be újrafordítás nélkül.',
+        },
+      ],
+      [
+        { en: 'GPUI in-process loader', ru: 'GPUI in-process лоадер', hu: 'GPUI beépített betöltő' },
+        {
+          en: 'Lightweight UI layer for themes, settings tab and on-screen extras on Project Phoenix.',
+          ru: 'Лёгкий UI-слой для тем, вкладки настроек и экранных элементов в Project Phoenix.',
+          hu: 'Könnyű UI-réteg témákhoz, beállításokhoz és képernyőn megjelenő extrákhoz a Project Phoenixben.',
+        },
+      ],
+    ],
+    notes: [
+      {
+        en: '<b>Two-layer resilience.</b> Because Phoenix is a compiled Rust binary without JS to patch, splitting network logic from UI means a client update can at most disable the smaller UI layer.',
+        ru: '<b>Двухслойная устойчивость.</b> Phoenix — скомпилированный Rust-бинарник без JS, поэтому разделение сети и UI гарантирует, что обновление клиента максимум отключит UI-слой.',
+        hu: '<b>Kétrétegű hibatűrés.</b> Mivel a Phoenix fordított Rust bináris JS nélkül, a hálózati és UI-réteg szétválasztása miatt a frissítések legfeljebb a kisebb UI-réteget érintik.',
+      },
+      {
+        en: '<b>Vencord 1:1 migration.</b> Plugin names match Vencord, and `phoecord import-vencord` + `phoecord theme import` carry settings and themes over directly.',
+        ru: '<b>Миграция 1:1 с Vencord.</b> Имена плагинов совпадают с Vencord, а `phoecord import-vencord` и `phoecord theme import` переносят конфиги и темы.',
+        hu: '<b>1:1 Vencord-migráció.</b> A pluginnevek megegyeznek a Vencordéval, a `phoecord import-vencord` pedig közvetlenül áthozza a beállításokat és témákat.',
+      },
+    ],
+  },
   'rp-state-mirror': {
     cat: 'bots',
     tag: { en: 'Discord bot · GTA5RP', ru: 'Discord-бот · GTA5RP', hu: 'Discord-bot · GTA5RP' },
@@ -322,7 +372,7 @@ export const labExtra: Record<string, LabExtra> = {
   'tg-ds-bridge': { cat: 'bots', tag: 'Telegram ↔ Discord', big: '2-way' },
   vencord: { cat: 'bots', tag: { en: 'Discord client plugins', ru: 'Плагины Discord-клиента', hu: 'Discord kliens pluginok' }, big: '5+' },
   lookup: { cat: 'bots', tag: { en: 'Discord lookup service', ru: 'Сервис поиска по Discord', hu: 'Discord kereső szolgáltatás' }, big: 'API' },
-  chetmedia: { cat: 'web', tag: { en: 'Streaming', ru: 'Стриминг', hu: 'Streaming' }, big: { en: '270k/day', ru: '270k/день', hu: '270k/nap' } },
+  chetmedia: { cat: 'web', tag: { en: 'Media · GitHub', ru: 'Медиа · GitHub', hu: 'Média · GitHub' }, big: 'Repo' },
   sofra: {
     cat: 'web',
     tag: { en: 'Restaurant POS', ru: 'POS для ресторанов', hu: 'Éttermi POS' },
@@ -349,6 +399,12 @@ export const labExtra: Record<string, LabExtra> = {
   astraip: { cat: 'minecraft', tag: astraTag, big: 'IP' },
   arcana: { cat: 'minecraft', tag: { en: 'Minecraft mod', ru: 'Мод Minecraft', hu: 'Minecraft mod' }, big: 'Mod' },
   'casino-plugin': { cat: 'minecraft', tag: { en: 'Minecraft plugin', ru: 'Плагин Minecraft', hu: 'Minecraft plugin' }, big: '1.21' },
+  rmcord: { cat: 'bots', tag: { en: 'Discord message cleaner', ru: 'Очистка сообщений Discord', hu: 'Discord üzenettörlő' }, big: 'TS' },
+  livewall: { cat: 'tools', tag: { en: 'macOS live wallpapers', ru: 'Живые обои macOS', hu: 'macOS élő háttérképek' }, big: 'Swift' },
+  'v-shift': { cat: 'tools', tag: { en: 'Riot account switcher', ru: 'Переключатель Riot-аккаунтов', hu: 'Riot fiókváltó' }, big: 'Go' },
+  'valorant-utils': { cat: 'tools', tag: { en: 'Desktop GUI · VALORANT', ru: 'Десктоп GUI · VALORANT', hu: 'Asztali GUI · VALORANT' }, big: 'Python' },
+  'valq-legends': { cat: 'minecraft', tag: { en: 'Paper 1.21.11 · 13 weapons', ru: 'Paper 1.21.11 · 13 оружий', hu: 'Paper 1.21.11 · 13 fegyver' }, big: '1.21.11' },
+  'valq-upgrader': { cat: 'minecraft', tag: { en: 'Paper 1.21.5 · Resource pack', ru: 'Paper 1.21.5 · Ресурспак', hu: 'Paper 1.21.5 · Resource pack' }, big: '1.21.5' },
 };
 
 /** Interface strings of the lab page. Strings with `{n}` or HTML are filled in by the page script. */

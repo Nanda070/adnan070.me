@@ -9,6 +9,16 @@ const ongoing = 'Folyamatban';
 const author = 'Szerző';
 
 export const huProjects: Record<string, HuProject> = {
+  phoecord: {
+    dates: '2026 — jelenleg',
+    role: 'Szerző és vezető fejlesztő',
+    summary:
+      'Új generációs natív Discord mod loader (Project Phoenix Rust + GPUI alapon, valamint a jelenlegi klienshez) helyi MITM proxyval és sandboxolt WASM pluginokkal.',
+    bullets: [
+      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) 60+ plugint kezel kliensfrissítéseken át, míg a beépített GPUI loader a témákért és a UI-ért felel.',
+      'Sandboxolt WASM plugin-futókörnyezet Rust vagy TypeScript alapú bővítményekhez újrafordítás nélkül, aláírt önfrissítéssel Windowsra, macOS-re és Linuxra.',
+    ],
+  },
   juniper: {
     dates: '2019 — 2025',
     role: 'Core fejlesztő — backend, frontend, adatbázis',
@@ -42,8 +52,8 @@ export const huProjects: Record<string, HuProject> = {
   chetmedia: {
     dates: '2026 — jelenleg',
     role: 'Alapító',
-    summary: 'Anime streaming a Cheterin stackben — katalógus, nézés, folyamatos működés.',
-    bullets: ['Megépítettem és üzemeltetem a streaming terméket a Cheterin közönségének.'],
+    summary: 'Médiamodul és eszközök a Cheterin ökoszisztémában.',
+    bullets: ['Média-repó a Cheterin stackben.'],
   },
   valqauym: {
     dates: '2026 — jelenleg',
@@ -186,6 +196,42 @@ export const huProjects: Record<string, HuProject> = {
     role: author,
     summary: 'Kaszinó plugin Minecraft 1.21.11 szerverekhez.',
     bullets: ['Szerveroldali kaszinójátékok survival szerverekhez.'],
+  },
+  rmcord: {
+    dates: '2026',
+    role: author,
+    summary: 'Saját Discord-üzenetek tömeges törlése egy lebegő panelről.',
+    bullets: ['Kliensoldali eszköz a Discord-üzenetelőzmények gyors tisztításához.'],
+  },
+  livewall: {
+    dates: '2026',
+    role: 'Fork / közreműködő',
+    summary: 'Élő háttérképek macOS-re: videó, web, GLSL shaderek és interaktív jelenetek Swiftben.',
+    bullets: ['Natív Wallpaper Engine alternatíva macOS-re Swift és GLSL shaderekkel.'],
+  },
+  'v-shift': {
+    dates: '2026',
+    role: author,
+    summary: 'Riot Games fiókváltó Windowsra.',
+    bullets: ['Könnyű Go segédprogram Riot Games fiókok gyors váltásához.'],
+  },
+  'valorant-utils': {
+    dates: '2026',
+    role: author,
+    summary: 'VALORANT segédeszközök letisztult asztali grafikus felülettel.',
+    bullets: ['Python alapú asztali segédprogramok VALORANT-hoz.'],
+  },
+  'valq-legends': {
+    dates: '2026',
+    role: author,
+    summary: 'Tizenhárom legendás fegyver aktív képességekkel Paper 1.21.11 szerverekhez.',
+    bullets: ['Egyedi aktív képességek és tárgymechanikák Paper 1.21.11-re.'],
+  },
+  'valq-upgrader': {
+    dates: '2026',
+    role: author,
+    summary: 'Tárgyfejlesztő kerék egyedi resource packkel Paper 1.21.5-höz (VALQAUYM).',
+    bullets: ['Interaktív fejlesztőkerék egyedi Minecraft resource packkel.'],
   },
 };
 
