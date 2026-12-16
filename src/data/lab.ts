@@ -317,13 +317,13 @@ export const labExtra: Record<string, LabExtra> = {
   phoecord: {
     cat: 'bots',
     tag: { en: 'Discord mod loader · Rust', ru: 'Мод-лоадер Discord · Rust', hu: 'Discord mod loader · Rust' },
-    big: '60+',
+    big: '140+',
     status: live,
     kpis: [
-      ['60+', { en: 'built-in & ported plugins', ru: 'встроенных и портированных плагинов', hu: 'beépített és portolt plugin' }],
+      ['140+', { en: 'built-in & ported plugins', ru: 'встроенных и портированных плагинов', hu: 'beépített és portolt plugin' }],
+      ['3000+', { en: 'users', ru: 'пользователей', hu: 'felhasználó' }],
       ['WASM', { en: 'sandboxed plugin runtime', ru: 'изолированный рантайм плагинов', hu: 'sandboxolt plugin-futókörnyezet' }],
-      ['2 layers', { en: 'MITM proxy + GPUI loader', ru: 'MITM-прокси + GPUI-лоадер', hu: 'MITM proxy + GPUI loader' }],
-      ['v0.9.1', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
+      ['v1.3.3', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
     ],
     flow: [
       [

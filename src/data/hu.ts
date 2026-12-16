@@ -15,7 +15,7 @@ export const huProjects: Record<string, HuProject> = {
     summary:
       'Új generációs natív Discord mod loader (Project Phoenix Rust + GPUI alapon, valamint a jelenlegi klienshez) helyi MITM proxyval és sandboxolt WASM pluginokkal.',
     bullets: [
-      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) 60+ plugint kezel kliensfrissítéseken át, míg a beépített GPUI loader a témákért és a UI-ért felel.',
+      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) 140+ plugint kezel kliensfrissítéseken át, míg a beépített GPUI loader a témákért és a UI-ért felel. Több mint 3000 felhasználó használja.',
       'Sandboxolt WASM plugin-futókörnyezet Rust vagy TypeScript alapú bővítményekhez újrafordítás nélkül, aláírt önfrissítéssel Windowsra, macOS-re és Linuxra.',
     ],
   },
