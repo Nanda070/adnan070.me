@@ -222,11 +222,11 @@ export const projects: Project[] = [
     },
     bullets: {
       en: [
-        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles 140+ plugins across client updates, paired with an in-process GPUI loader for themes and UI. Used by 3000+ people.',
+        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles 150+ plugins across client updates, paired with an in-process GPUI loader for themes and UI. Used by 20,000+ people.',
         'Sandboxed WASM plugin runtime supporting third-party plugins in Rust or TypeScript without rebuilding, plus self-updating signed releases for Windows, macOS and Linux.',
       ],
       ru: [
-        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет 140+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы и UI.. Им пользуются 3000+ человек',
+        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет 150+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы и UI.. Им пользуются 20 000+ человек',
         'Изолированный WASM-рантайм для сторонних плагинов на Rust или TypeScript без пересборки, плюс автообновление с проверкой подписи для Windows, macOS и Linux.',
       ],
     },
