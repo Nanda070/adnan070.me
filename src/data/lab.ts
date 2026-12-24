@@ -323,7 +323,7 @@ export const labExtra: Record<string, LabExtra> = {
       ['150+', { en: 'built-in & ported plugins', ru: 'встроенных и портированных плагинов', hu: 'beépített és portolt plugin' }],
       ['20,000+', { en: 'users', ru: 'пользователей', hu: 'felhasználó' }],
       ['WASM', { en: 'sandboxed plugin runtime', ru: 'изолированный рантайм плагинов', hu: 'sandboxolt plugin-futókörnyezet' }],
-      ['v1.3.3', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
+      ['v1.5.9', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
     ],
     flow: [
       [
@@ -405,6 +405,10 @@ export const labExtra: Record<string, LabExtra> = {
   'valorant-utils': { cat: 'tools', tag: { en: 'Desktop GUI · VALORANT', ru: 'Десктоп GUI · VALORANT', hu: 'Asztali GUI · VALORANT' }, big: 'Python' },
   'valq-legends': { cat: 'minecraft', tag: { en: 'Paper 1.21.11 · 13 weapons', ru: 'Paper 1.21.11 · 13 оружий', hu: 'Paper 1.21.11 · 13 fegyver' }, big: '1.21.11' },
   'valq-upgrader': { cat: 'minecraft', tag: { en: 'Paper 1.21.5 · Resource pack', ru: 'Paper 1.21.5 · Ресурспак', hu: 'Paper 1.21.5 · Resource pack' }, big: '1.21.5' },
+  'phoecord-portable': { cat: 'bots', tag: { en: 'Portable Discord client', ru: 'Портативный Discord-клиент', hu: 'Hordozható Discord kliens' }, big: 'USB' },
+  'tg-caller': { cat: 'tools', tag: { en: 'Voice bridge · Claude Code', ru: 'Голосовой мост · Claude Code', hu: 'Hanghíd · Claude Code' }, big: 'Voice' },
+  'ghosttype-hid': { cat: 'tools', tag: { en: 'ESP32-S3 · USB HID', ru: 'ESP32-S3 · USB HID', hu: 'ESP32-S3 · USB HID' }, big: 'ESP32' },
+  'rattle-type': { cat: 'tools', tag: { en: 'Terminal typing trainer', ru: 'Тренажёр печати', hu: 'Gépelésgyakorló' }, big: 'WPM' },
 };
 
 /** Interface strings of the lab page. Strings with `{n}` or HTML are filled in by the page script. */

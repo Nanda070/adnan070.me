@@ -222,11 +222,11 @@ export const projects: Project[] = [
     },
     bullets: {
       en: [
-        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles 150+ plugins across client updates, paired with an in-process GPUI loader for themes and UI. Used by 20,000+ people.',
+        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles most of the 150+ plugins across client updates, paired with an in-process GPUI loader for themes, settings pages and on-screen plugins on Windows, Linux and macOS. Used by 20,000+ people.',
         'Sandboxed WASM plugin runtime supporting third-party plugins in Rust or TypeScript without rebuilding, plus self-updating signed releases for Windows, macOS and Linux.',
       ],
       ru: [
-        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет 150+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы и UI.. Им пользуются 20 000+ человек',
+        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет большую часть из 150+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы, страницы настроек и плагины на экране в Windows, Linux и macOS. Им пользуются 20 000+ человек.',
         'Изолированный WASM-рантайм для сторонних плагинов на Rust или TypeScript без пересборки, плюс автообновление с проверкой подписи для Windows, macOS и Linux.',
       ],
     },
@@ -838,6 +838,82 @@ export const projects: Project[] = [
     bullets: {
       en: ['Interactive upgrade wheel UI driven by a custom Minecraft resource pack.'],
       ru: ['Интерактивное колесо улучшения предметов на базе кастомного ресурспака.'],
+    },
+  },
+  {
+    id: 'phoecord-portable',
+    name: 'PhoeCord Portable',
+    href: 'https://github.com/Nanda070/phoecord-portable',
+    stack: 'Rust, Windows',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Discord Phoenix with PhoeCord built in, in one folder: no installer, no admin rights.',
+      ru: 'Discord Phoenix со встроенным PhoeCord в одной папке: без установщика и прав администратора.',
+    },
+    bullets: {
+      en: ['A small Rust launcher that downloads the signed PhoeCord release, keeps it updated and stores sign-in, settings and plugins in its own folder, so it runs from a USB stick.'],
+      ru: ['Небольшой лаунчер на Rust: сам скачивает подписанный релиз PhoeCord, обновляет его и хранит вход, настройки и плагины в своей папке, поэтому работает и с флешки.'],
+    },
+  },
+  {
+    id: 'tg-caller',
+    name: 'tg-caller',
+    href: 'https://github.com/Nanda070/tg-caller',
+    stack: 'Python, TypeScript, ONNX',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Telegram voice and text bridge for Claude Code: talk to your coding sessions by phone call.',
+      ru: 'Голосовой и текстовый мост между Telegram и Claude Code: со своими сессиями можно говорить по звонку.',
+    },
+    bullets: {
+      en: ['Real-time calls with local speech recognition and synthesis, interruptions handled naturally, and spoken tasks passed on to Claude Code sessions on the PC.'],
+      ru: ['Звонки в реальном времени с локальным распознаванием и синтезом речи, бота можно перебивать, а сказанные вслух задачи уходят в сессии Claude Code на ПК.'],
+    },
+  },
+  {
+    id: 'ghosttype-hid',
+    name: 'GhostType-HID',
+    href: 'https://github.com/Nanda070/GhostType-HID',
+    stack: 'Python, C++, ESP32-S3, FastAPI, aiogram',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Types text and code snippets sent from Telegram on a PC through an ESP32-S3 USB keyboard.',
+      ru: 'Печатает на ПК текст и фрагменты кода из Telegram через ESP32-S3 в роли USB-клавиатуры.',
+    },
+    bullets: {
+      en: ['Non-blocking ESP32-S3 firmware with a PSRAM buffer, a rotary encoder for speed and haptic feedback, a FastAPI WebSocket server, and a Python simulator to work without the board.'],
+      ru: ['Неблокирующая прошивка ESP32-S3 с буфером в PSRAM, энкодером скорости и виброоткликом, WebSocket-сервер на FastAPI и симулятор на Python для работы без платы.'],
+    },
+  },
+  {
+    id: 'rattle-type',
+    name: 'rattle-type',
+    href: 'https://github.com/Nanda070/rattle-type',
+    stack: 'Rattle, Rust',
+    featured: false,
+    group: 'other',
+    offResume: true,
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Typing-speed trainer for the terminal, written in Rattle.',
+      ru: 'Тренажёр скорости печати для терминала, написан на Rattle.',
+    },
+    bullets: {
+      en: ['Counts mistakes by Levenshtein distance, so one skipped letter is one mistake, and shows accuracy, time and words per minute.'],
+      ru: ['Считает ошибки по расстоянию Левенштейна: пропущенная буква — это одна ошибка. Показывает точность, время и скорость.'],
     },
   },
 ];

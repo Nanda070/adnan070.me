@@ -15,7 +15,7 @@ export const huProjects: Record<string, HuProject> = {
     summary:
       'Új generációs natív Discord mod loader (Project Phoenix Rust + GPUI alapon, valamint a jelenlegi klienshez) helyi MITM proxyval és sandboxolt WASM pluginokkal.',
     bullets: [
-      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) 150+ plugint kezel kliensfrissítéseken át, míg a beépített GPUI loader a témákért és a UI-ért felel. Több mint 20 000 felhasználó használja.',
+      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) a 150+ plugin nagy részét kliensfrissítéseken át is kezeli, míg a beépített GPUI loader a témákért, a beállítási oldalakért és a képernyőn megjelenő pluginokért felel Windowson, Linuxon és macOS-en. Több mint 20 000 felhasználó használja.',
       'Sandboxolt WASM plugin-futókörnyezet Rust vagy TypeScript alapú bővítményekhez újrafordítás nélkül, aláírt önfrissítéssel Windowsra, macOS-re és Linuxra.',
     ],
   },
@@ -232,6 +232,30 @@ export const huProjects: Record<string, HuProject> = {
     role: author,
     summary: 'Tárgyfejlesztő kerék egyedi resource packkel Paper 1.21.5-höz (VALQAUYM).',
     bullets: ['Interaktív fejlesztőkerék egyedi Minecraft resource packkel.'],
+  },
+  'phoecord-portable': {
+    dates: '2026',
+    role: author,
+    summary: 'Discord Phoenix beépített PhoeCorddal, egyetlen mappában: telepítő és rendszergazdai jog nélkül.',
+    bullets: ['Kis Rust indítóprogram: letölti és frissíti az aláírt PhoeCord kiadást, a bejelentkezést, a beállításokat és a pluginokat pedig a saját mappájában tartja, így USB-kulcsról is fut.'],
+  },
+  'tg-caller': {
+    dates: '2026',
+    role: author,
+    summary: 'Telegram hang- és szövegalapú híd a Claude Code-hoz: a kódoló munkamenetekkel telefonhívásban lehet beszélni.',
+    bullets: ['Valós idejű hívások helyi beszédfelismeréssel és beszédszintézissel, közbevágható bottal; a kimondott feladatok a PC-n futó Claude Code munkamenetekhez kerülnek.'],
+  },
+  'ghosttype-hid': {
+    dates: '2026',
+    role: author,
+    summary: 'A Telegramból küldött szöveget és kódrészleteket USB-billentyűzetként működő ESP32-S3 gépeli be a PC-n.',
+    bullets: ['Nem blokkoló ESP32-S3 firmware PSRAM-pufferrel, sebességállító enkóderrel és haptikus visszajelzéssel, FastAPI WebSocket szerver, valamint Python szimulátor a hardver nélküli fejlesztéshez.'],
+  },
+  'rattle-type': {
+    dates: '2026',
+    role: author,
+    summary: 'Gépelési sebességet fejlesztő terminálprogram, Rattle nyelven.',
+    bullets: ['A hibákat Levenshtein-távolsággal számolja, így egy kihagyott betű egyetlen hiba, és mutatja a pontosságot, az időt és a sebességet.'],
   },
 };
 
