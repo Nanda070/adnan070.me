@@ -15,8 +15,9 @@ export const huProjects: Record<string, HuProject> = {
     summary:
       'Új generációs natív Discord mod loader (Project Phoenix Rust + GPUI alapon, valamint a jelenlegi klienshez) helyi MITM proxyval és sandboxolt WASM pluginokkal.',
     bullets: [
-      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) a 150+ plugin nagy részét kliensfrissítéseken át is kezeli, míg a beépített GPUI loader a témákért, a beállítási oldalakért és a képernyőn megjelenő pluginokért felel Windowson, Linuxon és macOS-en. Több mint 20 000 felhasználó használja.',
+      'Kétrétegű architektúra: egy helyi REST/Gateway proxy (rustls + rcgen) a 150+ plugin nagy részét kliensfrissítéseken át is kezeli, míg a beépített GPUI loader a témákért, a beállítási oldalakért és a képernyőn megjelenő pluginokért felel Windowson, Linuxon és macOS-en. Több mint 50 000 felhasználó használja.',
       'Sandboxolt WASM plugin-futókörnyezet Rust vagy TypeScript alapú bővítményekhez újrafordítás nélkül, aláírt önfrissítéssel Windowsra, macOS-re és Linuxra.',
+      'A lefordított Rust kliens kapcsolódási pontjait a program a gépi kódból keresi ki, nem rögzített címekről, ezért a legtöbb Discord-frissítés nem igényel módosítást. Több mint tíz közreműködőből álló nyílt forráskódú csapatot vezetek: 4300+ commit, 55+ kiadás, 4900+ automatikus teszt három platformon futó CI-ban.',
     ],
   },
   juniper: {
@@ -40,20 +41,20 @@ export const huProjects: Record<string, HuProject> = {
     dates: '2026 — jelenleg',
     role: 'Alapító és vezető fejlesztő',
     summary:
-      'Nyilvános, több szerveres Discord-bot webes vezérlőpulttal, plusz a Lookup és a ChetMedia ugyanabban az ökoszisztémában.',
+      'Nyilvános, több szerveres Discord-bot webes vezérlőpulttal, plusz a Lookup ugyanabban az ökoszisztémában.',
     bullets: [
-      'Saját rendszer, alapítása óta én építem és üzemeltetem; a szerzőség a weboldalak credits oldalán szerepel. Nyilvános, több szerveres Discord-bot webes vezérlőpulttal, jelenleg 518 szerveren: az adminok a böngészőben kapcsolják be a modulokat szerverenként, a tagok slash parancsokat használnak, minden szerver elszigetelt. Nyílt forráskódú (Apache-2.0), 358 commit: github.com/Nanda070/Cheterin-Bot.',
+      'Saját rendszer, alapítása óta én építem és üzemeltetem; a szerzőség a weboldalak credits oldalán szerepel. Nyilvános, több szerveres Discord-bot webes vezérlőpulttal, jelenleg 518 szerveren: az adminok a böngészőben kapcsolják be a modulokat szerverenként, a tagok slash parancsokat használnak, minden szerver elszigetelt. Nyílt forráskódú (Apache-2.0), 360+ commit: github.com/Nanda070/Cheterin-Bot.',
       'Modulok: moderáció (naplók, antispam, automod, hitelesítés, antiraid), szintek és XP, gazdaság és bolt, nyereményjátékok és szavazások, VALORANT-eszközök (Premier jelentkezések, szerepkörpanelek, Customs lobbyk). EN/RU felület.',
       'Cheterin Lookup: különálló nyilvános szolgáltatás saját SPA-val és API-val, független folyamatként futva, Discord ID-k és profilok feloldására; itt található a Vencord userplugins is.',
-      'ChetMedia: saját anime streaming termék (katalógus és nézés), napi kb. 270 000 megtekintéssel, csúcs 370 000.',
+      'ChetMedia (megszűnt): saját anime streaming termék katalógussal és lejátszóval, csúcson napi 370 000 megtekintéssel.',
       'CI pytesttel és frontend buildekkel GitHub Actionsön; systemd egységekkel, nginx mögött telepítve.',
     ],
   },
   chetmedia: {
-    dates: '2026 — jelenleg',
+    dates: '2026, megszűnt',
     role: 'Alapító',
-    summary: 'Médiamodul és eszközök a Cheterin ökoszisztémában.',
-    bullets: ['Média-repó a Cheterin stackben.'],
+    summary: 'Anime streaming oldal katalógussal és lejátszóval. Megszűnt, már nem karbantartott; a kód nyilvános marad.',
+    bullets: ['Csúcson napi 370 000 megtekintés.'],
   },
   valqauym: {
     dates: '2026 — jelenleg',
@@ -63,7 +64,7 @@ export const huProjects: Record<string, HuProject> = {
       'Én hoztam létre a projektet, és én vezetem a fejlesztőcsapatot; a tulajdonjog később egy másik személyhez került, aki a nyilvános arca lett. A szerzőség a valqauym.kz credits oldalán szerepel.',
       'A bot az egész szervert viszi: újoncok és szerepkörök, XP, érmék, bolt, kisállatok és családok, szezonok és kihívások, privát hangszobák, moderáció automoddal és anti-raiddel, események és tornák.',
       'Auto 5v5 customok hangcsatornából: rang szerint kiegyenlített csapatok, hangmozgatás, meccsstatisztika a HenrikDev API-ból és szezonális Elo; eddig 700+ auto custom.',
-      'Egy Python-folyamat futtatja a botot (~33 modul) és az aiohttp API-t (~44 csoport) egy React oldal mögött: stábpanel Discord-belépéssel és nyilvános oldalak lobbikhoz, meccsekhez, táblákhoz és profilokhoz. ~945 tag (2026. november).',
+      'Egy Python-folyamat futtatja a botot (~33 modul) és az aiohttp API-t (~44 csoport) egy React oldal mögött: stábpanel Discord-belépéssel és nyilvános oldalak lobbikhoz, meccsekhez, táblákhoz és profilokhoz. 1000+ tag.',
     ],
   },
   lookup: {
@@ -264,7 +265,7 @@ export const huStats: string[] = [
   'A Juniper által eddig kiszolgált szerverek',
   'A Juniper által eddig feldolgozott parancsok',
   'Cheterint futtató szerverek',
-  'ChetMedia megtekintés naponta (csúcs 370 ezer)',
+  'ChetMedia napi megtekintései a csúcson',
 ];
 
 export const huContacts: Record<string, string> = {

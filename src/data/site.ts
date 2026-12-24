@@ -72,8 +72,8 @@ export const resumeCopy: Record<
     skillGroups: [
       { name: 'Primary', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
       { name: 'Familiar', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
-      { name: 'Platforms', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
-      { name: 'Focus', items: 'Database performance, bot architecture, native proxies, community infrastructure' },
+      { name: 'Platforms', items: 'Discord API, GPUI, aiohttp, FastAPI, React, Next.js, Linux, Docker, nginx, systemd, GitHub Actions' },
+      { name: 'Focus', items: 'Database performance, bot architecture, native tooling and proxies, reverse engineering, community infrastructure' },
     ],
     languages: [
       { name: 'Azerbaijani', level: 'Native' },
@@ -95,8 +95,8 @@ export const resumeCopy: Record<
     skillGroups: [
       { name: 'Основные', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
       { name: 'Знаком', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
-      { name: 'Платформы', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
-      { name: 'Фокус', items: 'Производительность БД, архитектура ботов, нативные прокси, инфраструктура сообществ' },
+      { name: 'Платформы', items: 'Discord API, GPUI, aiohttp, FastAPI, React, Next.js, Linux, Docker, nginx, systemd, GitHub Actions' },
+      { name: 'Фокус', items: 'Производительность БД, архитектура ботов, нативный тулинг и прокси, реверс-инжиниринг, инфраструктура сообществ' },
     ],
     languages: [
       { name: 'Азербайджанский', level: 'родной' },
@@ -118,8 +118,8 @@ export const resumeCopy: Record<
     skillGroups: [
       { name: 'Elsődleges', items: 'Python, TypeScript / Node.js, Rust, Go, Java, SQL (PostgreSQL)' },
       { name: 'Ismerős', items: 'Dart (Flutter), C#, C++, Swift, WASM' },
-      { name: 'Platformok', items: 'Discord API, GPUI, Linux, nginx, systemd, GitHub Actions, React, Next.js' },
-      { name: 'Fókusz', items: 'Adatbázis-teljesítmény, botarchitektúra, natív proxyk, közösségi infrastruktúra' },
+      { name: 'Platformok', items: 'Discord API, GPUI, aiohttp, FastAPI, React, Next.js, Linux, Docker, nginx, systemd, GitHub Actions' },
+      { name: 'Fókusz', items: 'Adatbázis-teljesítmény, botarchitektúra, natív eszközök és proxyk, visszafejtés, közösségi infrastruktúra' },
     ],
     languages: [
       { name: 'Azerbajdzsáni', level: 'Anyanyelvi' },
@@ -181,8 +181,8 @@ export const stats: Stat[] = [
     label: { en: 'Servers running Cheterin', ru: 'Серверов с Cheterin' },
   },
   {
-    value: 270000,
-    label: { en: 'ChetMedia views per day (peak 370k)', ru: 'Просмотров ChetMedia в день (пик 370 тыс.)' },
+    value: 370000,
+    label: { en: 'Peak ChetMedia views per day', ru: 'Просмотров ChetMedia в день на пике' },
   },
 ];
 
@@ -190,6 +190,7 @@ export const marqueeStack = [
   'Python',
   'TypeScript',
   'Node.js',
+  'Rust',
   'Go',
   'Java',
   'PostgreSQL',
@@ -222,12 +223,14 @@ export const projects: Project[] = [
     },
     bullets: {
       en: [
-        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles most of the 150+ plugins across client updates, paired with an in-process GPUI loader for themes, settings pages and on-screen plugins on Windows, Linux and macOS. Used by 20,000+ people.',
+        'Two-layer architecture: a local REST/Gateway proxy (rustls + rcgen) handles most of the 150+ plugins across client updates, paired with an in-process GPUI loader for themes, settings pages and on-screen plugins on Windows, Linux and macOS. Used by 50,000+ people.',
         'Sandboxed WASM plugin runtime supporting third-party plugins in Rust or TypeScript without rebuilding, plus self-updating signed releases for Windows, macOS and Linux.',
+        'Hooks into a compiled Rust client are located from its own machine code instead of fixed addresses, so most Discord updates need no changes. I lead an open-source team of a dozen-plus contributors: 4,300+ commits, 55+ releases, 4,900+ automated tests in CI on three platforms.',
       ],
       ru: [
-        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет большую часть из 150+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы, страницы настроек и плагины на экране в Windows, Linux и macOS. Им пользуются 20 000+ человек.',
+        'Двухслойная архитектура: локальный REST/Gateway-прокси (rustls + rcgen) тянет большую часть из 150+ плагинов независимо от обновлений клиента, а in-process GPUI-лоадер отвечает за темы, страницы настроек и плагины на экране в Windows, Linux и macOS. Им пользуются 50 000+ человек.',
         'Изолированный WASM-рантайм для сторонних плагинов на Rust или TypeScript без пересборки, плюс автообновление с проверкой подписи для Windows, macOS и Linux.',
+        'Хуки в скомпилированный Rust-клиент находятся по его машинному коду, а не по фиксированным адресам, поэтому большинство обновлений Discord не требуют правок. Руковожу open source командой из десятка с лишним контрибьюторов: 4300+ коммитов, 55+ релизов, 4900+ автотестов в CI на трёх платформах.',
       ],
     },
   },
@@ -249,13 +252,13 @@ export const projects: Project[] = [
         'Created the project and lead its development team; ownership later passed to another person, who became its public face. Authorship is listed in the credits on valqauym.kz.',
         'The bot runs the server end to end: newcomers and roles, XP, coins, shop, pets and families, seasons and challenges, private voice rooms, moderation with automod and anti-raid, events and tournaments.',
         'Auto customs 5v5 from a voice channel: rank-balanced teams, voice moves, match stats pulled from the HenrikDev API and a seasonal Elo; 700+ auto customs so far.',
-        'One Python process runs the bot (~33 modules) and the aiohttp API (~44 groups) behind a React site: a staff panel with Discord sign-in and public pages for lobbies, matches, tables and profiles. ~945 members (Nov 2026).',
+        'One Python process runs the bot (~33 modules) and the aiohttp API (~44 groups) behind a React site: a staff panel with Discord sign-in and public pages for lobbies, matches, tables and profiles. 1,000+ members.',
       ],
       ru: [
         'Создал проект и руковожу командой разработки; владение позже перешло другому человеку, который стал его публичным лицом. Авторство указано в credits на valqauym.kz.',
         'Бот ведёт сервер целиком: новички и роли, XP, монеты, магазин, питомцы и семьи, сезоны и челленджи, приватные войсы, модерация с автомодом и антирейдом, ивенты и турниры.',
         'Автокастомки 5v5 из голосового канала: баланс команд по рангу, перенос по войсам, статистика матча из HenrikDev API и сезонное эло; уже 700+ автокастомок.',
-        'Один Python-процесс держит бота (~33 модуля) и aiohttp API (~44 группы) за React-сайтом: панель администрации со входом через Discord и публичные страницы лобби, матчей, таблиц и профилей. ~945 участников (ноябрь 2026).',
+        'Один Python-процесс держит бота (~33 модуля) и aiohttp API (~44 группы) за React-сайтом: панель администрации со входом через Discord и публичные страницы лобби, матчей, таблиц и профилей. 1000+ участников.',
       ],
     },
   },
@@ -317,43 +320,43 @@ export const projects: Project[] = [
     stack: 'Python, aiohttp, TypeScript, React (Vite), nginx, systemd, GitHub Actions',
     role: { en: 'Founder & lead developer', ru: 'Founder и lead developer' },
     summary: {
-      en: 'Public multi-server Discord bot with a web dashboard, plus Lookup and ChetMedia in the same ecosystem.',
-      ru: 'Публичный мульти-серверный Discord-бот с веб-дашбордом, плюс Lookup и ChetMedia в одной экосистеме.',
+      en: 'Public multi-server Discord bot with a web dashboard, plus Lookup in the same ecosystem.',
+      ru: 'Публичный мульти-серверный Discord-бот с веб-дашбордом, плюс Lookup в той же экосистеме.',
     },
     bullets: {
       en: [
-        'Own system, built and run by me since its founding; authorship is listed in the credits on the sites. Public multi-guild Discord bot with a web dashboard, now on 518 servers: admins enable modules per server in the browser, members use slash commands, each guild is isolated. Open source (Apache-2.0), 358 commits: github.com/Nanda070/Cheterin-Bot.',
+        'Own system, built and run by me since its founding; authorship is listed in the credits on the sites. Public multi-guild Discord bot with a web dashboard, now on 518 servers: admins enable modules per server in the browser, members use slash commands, each guild is isolated. Open source (Apache-2.0), 360+ commits: github.com/Nanda070/Cheterin-Bot.',
         'Modules: moderation (logs, antispam, automod, verification, antiraid), levels and XP, economy and shop, giveaways and polls, VALORANT tools (Premier applications, role panels, Customs lobbies). EN/RU interface.',
         'Cheterin Lookup: separate public service with its own SPA and API running as an independent process, for resolving Discord IDs and profiles; also hosts Vencord userplugins.',
-        'ChetMedia: own anime streaming product (catalog and watch), about 270,000 views per day, peak 370,000.',
+        'ChetMedia (discontinued): own anime streaming product, catalog and watch, 370,000 views per day at its peak.',
         'CI with pytest and frontend builds on GitHub Actions; deployed with systemd units behind nginx.',
       ],
       ru: [
-        'Собственная система, которую я строю и веду с момента основания; авторство указано в credits на сайтах. Публичный мульти-серверный Discord-бот с веб-дашбордом, сейчас на 518 серверах: админ включает модули для сервера в браузере, участники пользуются slash-командами, каждый сервер изолирован. Open source (Apache-2.0), 358 коммитов: github.com/Nanda070/Cheterin-Bot.',
+        'Собственная система, которую я строю и веду с момента основания; авторство указано в credits на сайтах. Публичный мульти-серверный Discord-бот с веб-дашбордом, сейчас на 518 серверах: админ включает модули для сервера в браузере, участники пользуются slash-командами, каждый сервер изолирован. Open source (Apache-2.0), 360+ коммитов: github.com/Nanda070/Cheterin-Bot.',
         'Модули: модерация (логи, антиспам, automod, верификация, antiraid), уровни и XP, экономика и магазин, розыгрыши и опросы, VALORANT-инструменты (заявки Premier, панели ролей, Customs-лобби). Интерфейс EN/RU.',
         'Cheterin Lookup: отдельный публичный сервис со своим SPA и API в независимом процессе, резолвит Discord ID и профили; там же Vencord userplugins.',
-        'ChetMedia: собственный аниме-стриминг (каталог и просмотр), около 270 000 просмотров в день, пик 370 000.',
+        'ChetMedia (закрыт): собственный аниме-стриминг, каталог и просмотр, 370 000 просмотров в день на пике.',
         'CI на GitHub Actions: pytest и сборка фронтенда; деплой через systemd за nginx.',
       ],
     },
   },
   {
     id: 'chetmedia',
-    name: 'Cheterin Media',
+    name: 'ChetMedia',
     href: 'https://github.com/Nanda070/cheterin-media',
     github: 'https://github.com/Nanda070/cheterin-media',
     featured: false,
     group: 'other',
     offResume: true,
-    dates: { en: '2026 — Present', ru: '2026 — н. в.' },
+    dates: { en: '2026, discontinued', ru: '2026, закрыт' },
     role: { en: 'Founder', ru: 'Founder' },
     summary: {
-      en: 'Media module and tooling in the Cheterin ecosystem.',
-      ru: 'Медиа-модуль и инструменты в экосистеме Cheterin.',
+      en: 'Anime streaming site with a catalog and player. Discontinued, no longer maintained; the code stays public.',
+      ru: 'Аниме-стриминг с каталогом и плеером. Закрыт и больше не поддерживается, код остаётся открытым.',
     },
     bullets: {
-      en: ['Media repository in the Cheterin stack.'],
-      ru: ['Медиа-репозиторий в стеке Cheterin.'],
+      en: ['370,000 views per day at its peak.'],
+      ru: ['370 000 просмотров в день на пике.'],
     },
   },
   {
@@ -415,6 +418,60 @@ export const projects: Project[] = [
       ru: [
         'Плагины SoundboardToVoice, vc-followUser, vc-voiceChatUtilities, vc-betterActivities, vencord-antirickroll и другие, в отдельных публичных репозиториях.',
       ],
+    },
+  },
+  {
+    id: 'phoecord-portable',
+    name: 'PhoeCord Portable',
+    href: 'https://github.com/Nanda070/phoecord-portable',
+    stack: 'Rust, Windows',
+    featured: false,
+    group: 'other',
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Discord Phoenix with PhoeCord built in, in one folder: no installer, no admin rights.',
+      ru: 'Discord Phoenix со встроенным PhoeCord в одной папке: без установщика и прав администратора.',
+    },
+    bullets: {
+      en: ['A small Rust launcher that downloads the signed PhoeCord release, keeps it updated and stores sign-in, settings and plugins in its own folder, so it runs from a USB stick.'],
+      ru: ['Небольшой лаунчер на Rust: сам скачивает подписанный релиз PhoeCord, обновляет его и хранит вход, настройки и плагины в своей папке, поэтому работает и с флешки.'],
+    },
+  },
+  {
+    id: 'tg-caller',
+    name: 'tg-caller',
+    href: 'https://github.com/Nanda070/tg-caller',
+    stack: 'Python, TypeScript, ONNX',
+    featured: false,
+    group: 'other',
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Telegram voice and text bridge for Claude Code: talk to your coding sessions by phone call.',
+      ru: 'Голосовой и текстовый мост между Telegram и Claude Code: со своими сессиями можно говорить по звонку.',
+    },
+    bullets: {
+      en: ['Real-time calls with local speech recognition and synthesis, interruptions handled naturally, and spoken tasks passed on to Claude Code sessions on the PC.'],
+      ru: ['Звонки в реальном времени с локальным распознаванием и синтезом речи, бота можно перебивать, а сказанные вслух задачи уходят в сессии Claude Code на ПК.'],
+    },
+  },
+  {
+    id: 'ghosttype-hid',
+    name: 'GhostType-HID',
+    href: 'https://github.com/Nanda070/GhostType-HID',
+    stack: 'Python, C++, ESP32-S3, FastAPI, aiogram',
+    featured: false,
+    group: 'other',
+    dates: { en: '2026', ru: '2026' },
+    role: { en: 'Author', ru: 'Автор' },
+    summary: {
+      en: 'Types text and code snippets sent from Telegram on a PC through an ESP32-S3 USB keyboard.',
+      ru: 'Печатает на ПК текст и фрагменты кода из Telegram через ESP32-S3 в роли USB-клавиатуры.',
+    },
+    bullets: {
+      en: ['Non-blocking ESP32-S3 firmware with a PSRAM buffer, a rotary encoder for speed and haptic feedback, a FastAPI WebSocket server, and a Python simulator to work without the board.'],
+      ru: ['Неблокирующая прошивка ESP32-S3 с буфером в PSRAM, энкодером скорости и виброоткликом, WebSocket-сервер на FastAPI и симулятор на Python для работы без платы.'],
     },
   },
   {
@@ -838,63 +895,6 @@ export const projects: Project[] = [
     bullets: {
       en: ['Interactive upgrade wheel UI driven by a custom Minecraft resource pack.'],
       ru: ['Интерактивное колесо улучшения предметов на базе кастомного ресурспака.'],
-    },
-  },
-  {
-    id: 'phoecord-portable',
-    name: 'PhoeCord Portable',
-    href: 'https://github.com/Nanda070/phoecord-portable',
-    stack: 'Rust, Windows',
-    featured: false,
-    group: 'other',
-    offResume: true,
-    dates: { en: '2026', ru: '2026' },
-    role: { en: 'Author', ru: 'Автор' },
-    summary: {
-      en: 'Discord Phoenix with PhoeCord built in, in one folder: no installer, no admin rights.',
-      ru: 'Discord Phoenix со встроенным PhoeCord в одной папке: без установщика и прав администратора.',
-    },
-    bullets: {
-      en: ['A small Rust launcher that downloads the signed PhoeCord release, keeps it updated and stores sign-in, settings and plugins in its own folder, so it runs from a USB stick.'],
-      ru: ['Небольшой лаунчер на Rust: сам скачивает подписанный релиз PhoeCord, обновляет его и хранит вход, настройки и плагины в своей папке, поэтому работает и с флешки.'],
-    },
-  },
-  {
-    id: 'tg-caller',
-    name: 'tg-caller',
-    href: 'https://github.com/Nanda070/tg-caller',
-    stack: 'Python, TypeScript, ONNX',
-    featured: false,
-    group: 'other',
-    offResume: true,
-    dates: { en: '2026', ru: '2026' },
-    role: { en: 'Author', ru: 'Автор' },
-    summary: {
-      en: 'Telegram voice and text bridge for Claude Code: talk to your coding sessions by phone call.',
-      ru: 'Голосовой и текстовый мост между Telegram и Claude Code: со своими сессиями можно говорить по звонку.',
-    },
-    bullets: {
-      en: ['Real-time calls with local speech recognition and synthesis, interruptions handled naturally, and spoken tasks passed on to Claude Code sessions on the PC.'],
-      ru: ['Звонки в реальном времени с локальным распознаванием и синтезом речи, бота можно перебивать, а сказанные вслух задачи уходят в сессии Claude Code на ПК.'],
-    },
-  },
-  {
-    id: 'ghosttype-hid',
-    name: 'GhostType-HID',
-    href: 'https://github.com/Nanda070/GhostType-HID',
-    stack: 'Python, C++, ESP32-S3, FastAPI, aiogram',
-    featured: false,
-    group: 'other',
-    offResume: true,
-    dates: { en: '2026', ru: '2026' },
-    role: { en: 'Author', ru: 'Автор' },
-    summary: {
-      en: 'Types text and code snippets sent from Telegram on a PC through an ESP32-S3 USB keyboard.',
-      ru: 'Печатает на ПК текст и фрагменты кода из Telegram через ESP32-S3 в роли USB-клавиатуры.',
-    },
-    bullets: {
-      en: ['Non-blocking ESP32-S3 firmware with a PSRAM buffer, a rotary encoder for speed and haptic feedback, a FastAPI WebSocket server, and a Python simulator to work without the board.'],
-      ru: ['Неблокирующая прошивка ESP32-S3 с буфером в PSRAM, энкодером скорости и виброоткликом, WebSocket-сервер на FastAPI и симулятор на Python для работы без платы.'],
     },
   },
   {

@@ -46,13 +46,13 @@ export const labExtra: Record<string, LabExtra> = {
   valqauym: {
     cat: 'valqauym',
     tag: { en: 'Server platform · VALORANT', ru: 'Платформа сервера · VALORANT', hu: 'Szerverplatform · VALORANT' },
-    big: '~945',
+    big: '1,000+',
     status: live,
     fig: 'hub',
     repoNote: private_,
     extra: [{ en: 'Credits', ru: 'Авторы', hu: 'Készítők' }, 'https://valqauym.kz/credits'],
     kpis: [
-      ['~945', { en: 'members on discord.gg/valqauym (Nov 2026)', ru: 'участников discord.gg/valqauym (ноябрь 2026)', hu: 'tag a discord.gg/valqauym szerveren (2026. nov.)' }],
+      ['1,000+', { en: 'members on discord.gg/valqauym', ru: 'участников discord.gg/valqauym', hu: 'tag a discord.gg/valqauym szerveren' }],
       ['700+', { en: 'auto customs played', ru: 'сыгранных автокастомок', hu: 'lejátszott auto custom' }],
       ['~33', { en: 'bot modules', ru: 'модулей бота', hu: 'botmodul' }],
       ['~44', { en: 'admin panel API groups', ru: 'групп API админ-панели', hu: 'admin panel API-csoport' }],
@@ -250,8 +250,8 @@ export const labExtra: Record<string, LabExtra> = {
     fig: 'cabinet',
     kpis: [
       ['518', { en: 'servers running Cheterin', ru: 'серверов с Cheterin', hu: 'szerveren fut a Cheterin' }],
-      ['358', { en: 'commits, Apache-2.0', ru: 'коммитов, Apache-2.0', hu: 'commit, Apache-2.0' }],
-      ['~270k', { en: 'ChetMedia views per day (peak 370k)', ru: 'просмотров ChetMedia в день (пик 370 тыс.)', hu: 'ChetMedia napi megtekintés (csúcs 370 ezer)' }],
+      ['360+', { en: 'commits, Apache-2.0', ru: 'коммитов, Apache-2.0', hu: 'commit, Apache-2.0' }],
+      ['370k', { en: 'peak ChetMedia views per day (discontinued)', ru: 'просмотров ChetMedia в день на пике (закрыт)', hu: 'ChetMedia napi megtekintés a csúcson (megszűnt)' }],
       ['EN / RU', { en: 'interface', ru: 'интерфейс', hu: 'felület' }],
     ],
     flow: [
@@ -308,9 +308,9 @@ export const labExtra: Record<string, LabExtra> = {
         hu: '<b>Külön feladat, külön folyamat.</b> A Lookup önállóan fut, így egy terheléscsúcs ott nem lassítja a botot.',
       },
       {
-        en: '<b>An ecosystem, not a single bot.</b> Lookup, Vencord userplugins and ChetMedia share the same stack.',
-        ru: '<b>Экосистема, а не один бот.</b> Lookup, Vencord-плагины и ChetMedia работают на одном стеке.',
-        hu: '<b>Ökoszisztéma, nem egyetlen bot.</b> A Lookup, a Vencord pluginok és a ChetMedia ugyanazon a stacken futnak.',
+        en: '<b>An ecosystem, not a single bot.</b> Lookup and the Vencord userplugins share the same stack; ChetMedia did too until it was discontinued.',
+        ru: '<b>Экосистема, а не один бот.</b> Lookup и Vencord-плагины работают на одном стеке, как и ChetMedia до закрытия.',
+        hu: '<b>Ökoszisztéma, nem egyetlen bot.</b> A Lookup és a Vencord pluginok ugyanazon a stacken futnak, ahogy megszűnéséig a ChetMedia is.',
       },
     ],
   },
@@ -321,7 +321,7 @@ export const labExtra: Record<string, LabExtra> = {
     status: live,
     kpis: [
       ['150+', { en: 'built-in & ported plugins', ru: 'встроенных и портированных плагинов', hu: 'beépített és portolt plugin' }],
-      ['20,000+', { en: 'users', ru: 'пользователей', hu: 'felhasználó' }],
+      ['50,000+', { en: 'users', ru: 'пользователей', hu: 'felhasználó' }],
       ['WASM', { en: 'sandboxed plugin runtime', ru: 'изолированный рантайм плагинов', hu: 'sandboxolt plugin-futókörnyezet' }],
       ['v1.5.9', { en: 'Win / macOS / Linux', ru: 'Win / macOS / Linux', hu: 'Win / macOS / Linux' }],
     ],
@@ -372,7 +372,7 @@ export const labExtra: Record<string, LabExtra> = {
   'tg-ds-bridge': { cat: 'bots', tag: 'Telegram ↔ Discord', big: '2-way' },
   vencord: { cat: 'bots', tag: { en: 'Discord client plugins', ru: 'Плагины Discord-клиента', hu: 'Discord kliens pluginok' }, big: '5+' },
   lookup: { cat: 'bots', tag: { en: 'Discord lookup service', ru: 'Сервис поиска по Discord', hu: 'Discord kereső szolgáltatás' }, big: 'API' },
-  chetmedia: { cat: 'web', tag: { en: 'Media · GitHub', ru: 'Медиа · GitHub', hu: 'Média · GitHub' }, big: 'Repo' },
+  chetmedia: { cat: 'web', tag: { en: 'Anime streaming', ru: 'Аниме-стриминг', hu: 'Anime streaming' }, big: '370k', status: { en: 'Discontinued', ru: 'Закрыт', hu: 'Megszűnt' } },
   sofra: {
     cat: 'web',
     tag: { en: 'Restaurant POS', ru: 'POS для ресторанов', hu: 'Éttermi POS' },
