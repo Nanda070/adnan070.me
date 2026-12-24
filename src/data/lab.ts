@@ -251,7 +251,7 @@ export const labExtra: Record<string, LabExtra> = {
     kpis: [
       ['518', { en: 'servers running Cheterin', ru: 'серверов с Cheterin', hu: 'szerveren fut a Cheterin' }],
       ['360+', { en: 'commits, Apache-2.0', ru: 'коммитов, Apache-2.0', hu: 'commit, Apache-2.0' }],
-      ['370k', { en: 'peak ChetMedia views per day (discontinued)', ru: 'просмотров ChetMedia в день на пике (закрыт)', hu: 'ChetMedia napi megtekintés a csúcson (megszűnt)' }],
+      ['370k', { en: 'peak ChetMedia visitors per day (discontinued)', ru: 'посетителей ChetMedia в день на пике (закрыт)', hu: 'ChetMedia napi látogató a csúcson (megszűnt)' }],
       ['EN / RU', { en: 'interface', ru: 'интерфейс', hu: 'felület' }],
     ],
     flow: [
@@ -405,7 +405,7 @@ export const labExtra: Record<string, LabExtra> = {
   'valorant-utils': { cat: 'tools', tag: { en: 'Desktop GUI · VALORANT', ru: 'Десктоп GUI · VALORANT', hu: 'Asztali GUI · VALORANT' }, big: 'Python' },
   'valq-legends': { cat: 'minecraft', tag: { en: 'Paper 1.21.11 · 13 weapons', ru: 'Paper 1.21.11 · 13 оружий', hu: 'Paper 1.21.11 · 13 fegyver' }, big: '1.21.11' },
   'valq-upgrader': { cat: 'minecraft', tag: { en: 'Paper 1.21.5 · Resource pack', ru: 'Paper 1.21.5 · Ресурспак', hu: 'Paper 1.21.5 · Resource pack' }, big: '1.21.5' },
-  'phoecord-portable': { cat: 'bots', tag: { en: 'Portable Discord client', ru: 'Портативный Discord-клиент', hu: 'Hordozható Discord kliens' }, big: 'USB' },
+  'phoecord-portable': { cat: 'bots', tag: { en: 'Pet project of PhoeCord', ru: 'Пет-проект PhoeCord', hu: 'A PhoeCord hobbiprojektje' }, big: 'USB' },
   'tg-caller': { cat: 'tools', tag: { en: 'Voice bridge · Claude Code', ru: 'Голосовой мост · Claude Code', hu: 'Hanghíd · Claude Code' }, big: 'Voice' },
   'ghosttype-hid': { cat: 'tools', tag: { en: 'ESP32-S3 · USB HID', ru: 'ESP32-S3 · USB HID', hu: 'ESP32-S3 · USB HID' }, big: 'ESP32' },
   'rattle-type': { cat: 'tools', tag: { en: 'Terminal typing trainer', ru: 'Тренажёр печати', hu: 'Gépelésgyakorló' }, big: 'WPM' },

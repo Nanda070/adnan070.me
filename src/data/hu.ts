@@ -46,7 +46,7 @@ export const huProjects: Record<string, HuProject> = {
       'Saját rendszer, alapítása óta én építem és üzemeltetem; a szerzőség a weboldalak credits oldalán szerepel. Nyilvános, több szerveres Discord-bot webes vezérlőpulttal, jelenleg 518 szerveren: az adminok a böngészőben kapcsolják be a modulokat szerverenként, a tagok slash parancsokat használnak, minden szerver elszigetelt. Nyílt forráskódú (Apache-2.0), 360+ commit: github.com/Nanda070/Cheterin-Bot.',
       'Modulok: moderáció (naplók, antispam, automod, hitelesítés, antiraid), szintek és XP, gazdaság és bolt, nyereményjátékok és szavazások, VALORANT-eszközök (Premier jelentkezések, szerepkörpanelek, Customs lobbyk). EN/RU felület.',
       'Cheterin Lookup: különálló nyilvános szolgáltatás saját SPA-val és API-val, független folyamatként futva, Discord ID-k és profilok feloldására; itt található a Vencord userplugins is.',
-      'ChetMedia (megszűnt): saját anime streaming termék katalógussal és lejátszóval, csúcson napi 370 000 megtekintéssel.',
+      'ChetMedia (megszűnt): saját anime streaming termék katalógussal és lejátszóval, csúcson napi 370 000 látogatóval.',
       'CI pytesttel és frontend buildekkel GitHub Actionsön; systemd egységekkel, nginx mögött telepítve.',
     ],
   },
@@ -54,7 +54,7 @@ export const huProjects: Record<string, HuProject> = {
     dates: '2026, megszűnt',
     role: 'Alapító',
     summary: 'Anime streaming oldal katalógussal és lejátszóval. Megszűnt, már nem karbantartott; a kód nyilvános marad.',
-    bullets: ['Csúcson napi 370 000 megtekintés.'],
+    bullets: ['Csúcson napi 370 000 látogató.'],
   },
   valqauym: {
     dates: '2026 — jelenleg',
@@ -235,7 +235,7 @@ export const huProjects: Record<string, HuProject> = {
     bullets: ['Interaktív fejlesztőkerék egyedi Minecraft resource packkel.'],
   },
   'phoecord-portable': {
-    dates: '2026',
+    dates: 'A PhoeCord hobbiprojektje',
     role: author,
     summary: 'Discord Phoenix beépített PhoeCorddal, egyetlen mappában: telepítő és rendszergazdai jog nélkül.',
     bullets: ['Kis Rust indítóprogram: letölti és frissíti az aláírt PhoeCord kiadást, a bejelentkezést, a beállításokat és a pluginokat pedig a saját mappájában tartja, így USB-kulcsról is fut.'],
@@ -265,7 +265,7 @@ export const huStats: string[] = [
   'A Juniper által eddig kiszolgált szerverek',
   'A Juniper által eddig feldolgozott parancsok',
   'Cheterint futtató szerverek',
-  'ChetMedia napi megtekintései a csúcson',
+  'ChetMedia napi látogatói a csúcson',
 ];
 
 export const huContacts: Record<string, string> = {

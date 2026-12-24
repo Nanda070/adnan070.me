@@ -182,7 +182,7 @@ export const stats: Stat[] = [
   },
   {
     value: 370000,
-    label: { en: 'Peak ChetMedia views per day', ru: 'Просмотров ChetMedia в день на пике' },
+    label: { en: 'Peak ChetMedia visitors per day', ru: 'Посетителей ChetMedia в день на пике' },
   },
 ];
 
@@ -328,14 +328,14 @@ export const projects: Project[] = [
         'Own system, built and run by me since its founding; authorship is listed in the credits on the sites. Public multi-guild Discord bot with a web dashboard, now on 518 servers: admins enable modules per server in the browser, members use slash commands, each guild is isolated. Open source (Apache-2.0), 360+ commits: github.com/Nanda070/Cheterin-Bot.',
         'Modules: moderation (logs, antispam, automod, verification, antiraid), levels and XP, economy and shop, giveaways and polls, VALORANT tools (Premier applications, role panels, Customs lobbies). EN/RU interface.',
         'Cheterin Lookup: separate public service with its own SPA and API running as an independent process, for resolving Discord IDs and profiles; also hosts Vencord userplugins.',
-        'ChetMedia (discontinued): own anime streaming product, catalog and watch, 370,000 views per day at its peak.',
+        'ChetMedia (discontinued): own anime streaming product, catalog and watch, 370,000 visitors per day at its peak.',
         'CI with pytest and frontend builds on GitHub Actions; deployed with systemd units behind nginx.',
       ],
       ru: [
         'Собственная система, которую я строю и веду с момента основания; авторство указано в credits на сайтах. Публичный мульти-серверный Discord-бот с веб-дашбордом, сейчас на 518 серверах: админ включает модули для сервера в браузере, участники пользуются slash-командами, каждый сервер изолирован. Open source (Apache-2.0), 360+ коммитов: github.com/Nanda070/Cheterin-Bot.',
         'Модули: модерация (логи, антиспам, automod, верификация, antiraid), уровни и XP, экономика и магазин, розыгрыши и опросы, VALORANT-инструменты (заявки Premier, панели ролей, Customs-лобби). Интерфейс EN/RU.',
         'Cheterin Lookup: отдельный публичный сервис со своим SPA и API в независимом процессе, резолвит Discord ID и профили; там же Vencord userplugins.',
-        'ChetMedia (закрыт): собственный аниме-стриминг, каталог и просмотр, 370 000 просмотров в день на пике.',
+        'ChetMedia (закрыт): собственный аниме-стриминг, каталог и просмотр, 370 000 посетителей в день на пике.',
         'CI на GitHub Actions: pytest и сборка фронтенда; деплой через systemd за nginx.',
       ],
     },
@@ -355,8 +355,8 @@ export const projects: Project[] = [
       ru: 'Аниме-стриминг с каталогом и плеером. Закрыт и больше не поддерживается, код остаётся открытым.',
     },
     bullets: {
-      en: ['370,000 views per day at its peak.'],
-      ru: ['370 000 просмотров в день на пике.'],
+      en: ['370,000 visitors per day at its peak.'],
+      ru: ['370 000 посетителей в день на пике.'],
     },
   },
   {
@@ -427,7 +427,7 @@ export const projects: Project[] = [
     stack: 'Rust, Windows',
     featured: false,
     group: 'other',
-    dates: { en: '2026', ru: '2026' },
+    dates: { en: 'Pet project of PhoeCord', ru: 'Пет-проект PhoeCord' },
     role: { en: 'Author', ru: 'Автор' },
     summary: {
       en: 'Discord Phoenix with PhoeCord built in, in one folder: no installer, no admin rights.',
